@@ -55,3 +55,7 @@ These requirements come from TRMNL firmware 1.5.12 and are already handled. Keep
 - The device skips the download when `filename` hasn't changed.
 
 `stub.js` (`npm run stub`) is a minimal test server for checking a new device.
+
+## License
+
+[MIT](LICENSE)
